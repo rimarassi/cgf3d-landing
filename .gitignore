@@ -1,0 +1,76 @@
+# Dependências e gerenciadores de pacotes
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+bower_components/
+jspm_packages/
+
+# Ambiente e variáveis sensíveis
+.env
+.env.local
+.env.*.local
+*.env
+
+# Especificação interna — não versionar (contém dados do projeto)
+PROMPT.md
+
+# Relatórios internos de qualidade — não versionar
+RELATORIO_QC.md
+
+# Build e saída de bundlers (Vite, Webpack, Parcel, etc.)
+dist/
+build/
+out/
+.next/
+nuxt/
+.svelte-kit/
+.cache/
+.parcel-cache/
+.vite/
+*.tsbuildinfo
+
+# IDE e editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+.vscode/*.code-workspace
+.idea/*.iml
+.idea/*.ipr
+.idea/*.iws
+*.sublime-project
+*.sublime-workspace
+
+# Logs, testes e cobertura
+logs/
+*.log
+npm-debug.log*
+coverage/
+.nyc_output/
+
+# Sistema operacional
+$RECYCLE.BIN/
+*.bak
+*.temp
+[Ee]ehumbs.db
+[Dd]esktop.ini
+
+# Ambiente de desenvolvimento local
+.cgf-server/
+shots/
+*.tmp
+
+# Certificados e chaves (se houver no futuro)
+*.key
+*.pem
+*.crt
+*.pfx
+*.p12
